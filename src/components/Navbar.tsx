@@ -11,24 +11,21 @@ export default function Navbar() {
     { label: "Contact", href: "contact" },
   ];
 
-  // Smooth scroll function
   const handleScroll = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
       element.scrollIntoView({ behavior: "smooth", block: "start" });
-      setOpen(false); // Close mobile menu on click
+      setOpen(false);
     }
   };
 
   return (
     <nav className="w-full fixed top-0 z-50 backdrop-blur-md bg-white/80">
       <div className="max-w-6xl mx-auto flex items-center justify-between px-4 py-4">
-        {/* Logo */}
         <h1 className="text-3xl font-extrabold tracking-tight bg-[#1E3A8A] hover:bg-[#1B2E70] text-transparent bg-clip-text">
           AeroUI
         </h1>
 
-        {/* Desktop Navigation */}
         <div className="hidden md:flex gap-8">
           {links.map((link, i) => (
             <button
@@ -42,7 +39,6 @@ export default function Navbar() {
           ))}
         </div>
 
-        {/* Mobile Toggle */}
         <Button
           variant="ghost"
           size="icon"
@@ -58,7 +54,6 @@ export default function Navbar() {
         </Button>
       </div>
 
-      {/* Mobile Dropdown */}
       <div
         className={`md:hidden overflow-hidden transition-all duration-300 ${
           open ? "max-h-60 opacity-100" : "max-h-0 opacity-0"

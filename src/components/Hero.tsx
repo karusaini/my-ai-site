@@ -6,7 +6,6 @@ export default function Hero() {
   return (
     <section className="w-full pt-36 pb-20 bg-gray-50">
       <div className="max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center gap-10 px-4">
-        {/* ---------------- Text Section ---------------- */}
         <motion.div
           className="flex-1 text-center md:text-left mt-6 md:mt-0"
           initial={{ opacity: 0, x: -60 }}
@@ -31,7 +30,6 @@ export default function Hero() {
             AI-powered development to help you create clean, responsive UIs.
           </motion.p>
 
-          {/* Button Animation */}
           <motion.div
             className="mt-6 flex justify-center md:justify-center pt-3"
             initial={{ opacity: 0, y: 15 }}
@@ -50,7 +48,6 @@ export default function Hero() {
           </motion.div>
         </motion.div>
 
-        {/* ---------------- Image Section ---------------- */}
         <motion.div
           className="flex-1"
           initial={{ opacity: 0, x: 60 }}
